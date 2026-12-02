@@ -194,6 +194,8 @@ class Experiment():
             programs=program_refs,
             n_shots=[shots for _ in range(len(program_refs))],
             backend_config=backend_config,
+            max_cost=1000000,
+            n_qubits=self.n_qubits,
             name=f"{self.protocol} job" + timestamp,
         )
         
