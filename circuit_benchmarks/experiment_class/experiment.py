@@ -28,7 +28,7 @@ from hugr.qsystem.result import QsysResult
 from selene_sim import build
 
 try:
-    from dfl_parser import get_selene_output, parse_output
+    from circuit_benchmarks.utils.dfl_parser import get_selene_output, parse_output
 except:
     pass
 
@@ -201,7 +201,6 @@ class Experiment():
         
         # add Nexus UUID as attribute
         self.nexus_id = execute_job_ref.id
-        
         # save experiment
         if save == True:
             self.save(filename=self.filename)
